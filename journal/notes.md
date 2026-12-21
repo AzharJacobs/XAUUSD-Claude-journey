@@ -5,7 +5,7 @@ What each chart shows. Times are SAST. Charts are in `journal/charts/`. Trades #
 | # | R | What happened |
 |---|---|---|
 | 1 | +1.81 | Rally into the zone, quick rejection, straight to TP. |
-| 2 | -1.00 | Bought into a drop that had run since the 14:00s high. Stopped in 2 minutes. |
+| 2 | -1.00 | Bought into a drop that had run since the 14:30 high. Stopped in 2 minutes. |
 | 3 | +2.08 | Fast drop, held the low, sharp snap back. TP in 10 minutes. |
 | 4 | -1.00 | Sold a strong push up. Got past +1R, then buyers came back. |
 | 5 | +1.49 | Big flush, quick recovery. Kept rising well past TP. |
