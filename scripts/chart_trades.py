@@ -1,4 +1,4 @@
-"""Draws one sheet per 4 trades: 1H on the left, 5M on the right. Saved in journal/charts/. Months 1-2 only."""
+"""Draws one sheet per 4 trades: 1H on the left, 5M on the right. Saved in journal/charts/."""
 import bisect, os
 from datetime import timedelta
 import matplotlib; matplotlib.use("Agg")
@@ -26,9 +26,9 @@ def ticks(ax, c, n, fmt):
 
 def main():
     out = os.path.join(f.b.ROOT, "journal", "charts"); os.makedirs(out, exist_ok=True)
-    ts = [t for t in f.features() if t["o"] < f.CUTOFF]
-    for p in range(0, len(ts), 4):
-        g = ts[p:p + 4]
+    ts = f.features()
+    a_, b_ = [t for t in ts if t["o"] < f.CUTOFF], [t for t in ts if t["o"] >= f.CUTOFF]
+    for g in [x[p:p + 4] for x in (a_, b_) for p in range(0, len(x), 4)]:
         fig, axs = plt.subplots(len(g), 2, figsize=(15, 4.1 * len(g)), gridspec_kw=dict(width_ratios=[1, 1.7]), squeeze=False)
         fig.patch.set_facecolor("#fcfcfb")
         for (a, m), t in zip(axs, g):

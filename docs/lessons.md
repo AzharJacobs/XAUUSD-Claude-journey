@@ -1,7 +1,7 @@
 # Lessons: "When I see X -> do Y"
 
 - Built from **months 1-2 only** (28 Sep to 27 Nov): 57 trades, 27 wins, +18.81R. The copy trade #35 is left out.
-- The 18 trades from 30 Nov on were **not used**. They are the test in Step 3.
+- The 19 trades from 30 Nov on were **not used**. They are the test in Step 3.
 - "#" is the trade number in `journal/trades.md`. Charts are in `journal/charts/`, a note per trade is in `journal/notes.md`.
 - These lessons were found and measured on the same trades, so expect them to look worse on new ones.
 

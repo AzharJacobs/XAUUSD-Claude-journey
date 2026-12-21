@@ -1,6 +1,6 @@
-# Trade notes (months 1-2)
+# Trade notes
 
-What each chart shows. Times are SAST. Charts are in `journal/charts/`. Later trades are left out on purpose until the Step 3 test.
+What each chart shows. Times are SAST. Charts are in `journal/charts/`. Trades #59 on are month 3; their notes were written after the Step 3 test.
 
 | # | R | What happened |
 |---|---|---|
@@ -62,3 +62,22 @@ What each chart shows. Times are SAST. Charts are in `journal/charts/`. Later tr
 | 56 | +1.84 | Sweep below the range, quick recovery to TP. |
 | 57 | +1.50 | Poke above the last high, rejected. Fell to TP. |
 | 58 | +2.00 | Sold a quiet pause after a fall. Went to TP. |
+| 59 | -1.00 | Bought the pullback at the top of the swing. Price turned down. |
+| 60 | -1.00 | Sold a strong push up. Got past +1.5R (TP needed +1.94R), then stopped. |
+| 61 | -1.00 | One poke hit the SL, then price fell far past TP. |
+| 62 | -1.00 | Sold after a quiet drift down. Sharp bounce straight to the SL. |
+| 63 | +1.49 | Sold a poke above the range. Just reached TP before a big spike up. |
+| 64 | -1.00 | Bought a dip that became a long slide. No bounce. |
+| 65 | -1.00 | Bought that same slide. No bounce. |
+| 66 | -1.00 | Bought the slide again. Got to +1R, then a dip hit the SL. |
+| 67 | -1.00 | Price jumped at 15:30:03 on the first Friday of the month and went straight through the SL. |
+| 68 | -1.00 | Choppy all night. Almost at TP, then a spike hit the SL. |
+| 69 | +1.54 | Long wick above the zone, rejected. Steady fall to TP and beyond. |
+| 70 | +1.50 | Sweep below the low, recovered. TP, then it all came back. |
+| 71 | -1.00 | Sold straight into a strong push up. Stopped in 18 minutes. |
+| 72 | +2.00 | Sold after a long climb had stalled. Fell to TP and far beyond. |
+| 73 | +1.45 | Same move as #72, taken by MAIN. TP and far beyond. |
+| 74 | -1.00 | Sold after a day of falling. Got past +1R, then a strong turn up. |
+| 75 | -1.00 | Sold into that same turn up. Stopped in 20 minutes. |
+| 76 | +1.50 | Slow sweep, came close to the SL, then a strong rise past TP. |
+| 77 | -1.00 | Bought a sharp fall. No real bounce. |
