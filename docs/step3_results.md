@@ -35,7 +35,7 @@ For comparison, months 1-2 with the same rules: 26 trades, 15 wins, +30.40R, avg
 
 ## What the test cannot tell us
 
-- 11 trades is very few. The whole profit is 3 MAIN wins and 1 FVG win. Two fewer wins and it would be a loss.
+- 11 trades is very few. The whole profit is 3 MAIN wins and 1 FVG win. If just one of them had lost, the total would be below zero.
 - Only trades the EA really took are used. Skipping a trade could have opened the slot for another signal, and that is not counted.
 
 ## Decision for Step 4
