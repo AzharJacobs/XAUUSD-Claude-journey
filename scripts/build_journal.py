@@ -14,7 +14,10 @@ EMA_LEN, SLOPE_H, ATR_LEN, FLAT = 50, 10, 24, 0.5   # fixed before looking at re
 
 
 def rows(pattern):
-    with open(glob.glob(os.path.join(ROOT, "data", pattern))[0], newline="") as f:
+    # GOLD_DATA=data/older runs everything on the older candles (no trades file there)
+    found = glob.glob(os.path.join(ROOT, os.environ.get("GOLD_DATA", "data"), pattern))
+    if not found and "trades" in pattern: return []
+    with open(found[0], newline="") as f:
         return list(csv.DictReader(f))
 
 

@@ -7,7 +7,7 @@ import build_journal as b
 
 CUTOFF = datetime(2026, 11, 28)      # months 1-2 end here; later trades are kept for the Step 3 test
 M5 = timedelta(minutes=5)
-SPR = 0.20                           # candles are bid prices; sells close at ask
+SPR = float(os.environ.get("GOLD_SPREAD", "0.20"))                           # candles are bid prices; sells close at ask
 
 
 def load_m5():
