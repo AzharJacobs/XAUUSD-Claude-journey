@@ -10,7 +10,7 @@ def one(g, k="R"):
     busy = datetime.min; o = []
     for s in sorted(g, key=lambda s: s["t"]):
         if s["t"] < busy: continue
-        busy = s["end"]; o.append(s)
+        busy = s["end"] + f.M5; o.append(s)
     return o
 
 

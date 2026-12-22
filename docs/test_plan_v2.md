@@ -1,5 +1,7 @@
 # Test plan v2: quiet day NY sweep
 
+> **Status: FAILED on older candles and dropped.** See `docs/older_candles_results.md`.
+
 One setup, built from the day journal. It replaces rules v1. Demo or paper only.
 
 ## The rules

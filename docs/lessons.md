@@ -1,5 +1,7 @@
 # Lessons: "When I see X -> do Y"
 
+> **Update:** none of these lessons became a rule. After testing on other data, the EA stays as it is. See `docs/older_candles_results.md`.
+
 > Update: two of these lessons (2 and 5) did not hold up when checked on signals the EA never traded. See `docs/day_findings.md`.
 
 - Built from **months 1-2 only** (28 Sep to 27 Nov): 57 trades, 27 wins, +18.81R. The copy trade #35 is left out.

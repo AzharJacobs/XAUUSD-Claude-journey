@@ -1,5 +1,7 @@
 # What the day journal taught me
 
+> **Update:** findings 2 and 4 and some of the corrections at the end did not hold on older candles. See `docs/older_candles_results.md`.
+
 From reading all 60 days in `journal/days.md` and rebuilding every EA signal from the candles. The rebuild matches all 77 real trades.
 
 ## 1. MAIN is a back-and-forth setup
