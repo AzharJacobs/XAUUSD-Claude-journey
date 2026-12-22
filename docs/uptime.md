@@ -32,6 +32,11 @@ The 24 would have made about -3.2R, so the gaps cost nothing this time. That was
 
 The 3 signals on the evening of 4 Dec were skipped by the weekly loss limit, as designed.
 
+## Trades that close while the EA is off
+
+- SL and TP still work, because they sit with the broker.
+- But the EA does not log the trade, and its loss-streak and drawdown stops never see it. This happened on 30 Oct, 25 Nov and 21 Dec.
+
 ## Two copies were running
 
 - From 26 to 30 Oct two copies ran together, one at $25 risk and one at $10. Both also started on 12 Oct and 6 Nov.
