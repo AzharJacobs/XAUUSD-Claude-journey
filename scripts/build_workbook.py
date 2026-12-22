@@ -114,6 +114,9 @@ for k,v in enumerate([
 ("Buys or sells?","Neither is better by itself. What matters is whether price has turned."),
 ("What do we test first?","Waiting for the turn: a break of the last small 5m high or low before entering. It targets the biggest group of losers."),
 ("What must not break?","The fast snap-back winners. If waiting makes us miss #3, #18, #29 or #52, the rule is too strict.")]): row(s,5+k,v,True)
+# ---- My plans
+s=sheet("My plans","Claude's own paper plans","Written before the move, never changed afterwards. Paper only.",[14,34,44,44,50]); head(s,4,["Date","Plan","What happened","My mistake","What I do next time"])
+row(s,5,["22 Dec","B: buy after a drop to 3580 and a 5m close back above 3589","No trade. Low was about 3583 at 12:20, then price closed back above 3589 at about 12:35. By 14:24 a buy there was about flat","I guessed 3580. There was no level there. The real level was 3589","Count the flush from the level: $3 or more past it, then back over it within 30 minutes. Not proven yet, so I track it"],True)
 # ---- Charts
 s=sheet("Charts","Every trade on the chart","Left: 1H picture. Right: 5m trade. Red box = entry to SL, green box = entry to TP, dashed line = the EA's level. Very long trades are cut off on the right.",[10]+[11]*14)
 for n in ns:
