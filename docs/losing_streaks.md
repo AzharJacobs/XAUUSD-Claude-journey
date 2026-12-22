@@ -34,3 +34,18 @@ No tested rule removes the streaks. The dependable control is risk per trade.
 | $10 | 20R | $85 | $160 |
 
 At $25 a normal bad run is enough to pause the EA. An older MT5 test over several years had a drop of 39R, so $10 is not a guarantee either.
+
+## Update 22 Dec: closer TP (`scripts/closer_tp.py`)
+
+| TP | Demo | Jan-Sep |
+|---|---|---|
+| EA now | 43%, +15.5R, drop 8.5, longest 6 | 41%, +42.9R, drop 16.0, longest 12 |
+| 1.5R | 43%, +6.5R, drop 8.5, longest 6 | 47%, +46.2R, drop 10.5, longest 8 |
+| **1.25R** | 51%, +11.8R, drop 7.5, longest 4 | 50%, +37.5R, drop 9.0, longest 7 |
+| 1.0R | 57%, +10.0R, drop 8.0, longest 4 | 52%, +14.0R, drop 9.0, longest 6 |
+| 0.75R | 63%, +8.0R, drop 6.7, longest 4 | 61%, +17.7R, drop 8.3, longest 6 |
+| 0.5R | 70%, +3.5R, drop 5.0, longest 3 | 69%, +10.0R, drop 11.5, longest 5 |
+
+First change that shortened the streak in both periods. It costs profit, and the levels around it are uneven, so 1.25R may be partly luck. Track on paper next to the EA; no change to v1.3.
+
+Chance of at least one run of 6 losses in 100 trades: 85% at a 41% win rate, 55% at 50%, 21% at 60%, 5% at 70%.
