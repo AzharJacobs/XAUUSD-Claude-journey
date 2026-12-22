@@ -21,6 +21,7 @@
 | Calmer | 10 | 7 | +10.94 | won #10, 20, 30, 33, 47, 50, 58; lost #6, 16, 23 |
 
 ### 2. Price sits past the zone for over 2 hours -> skip it
+> Update 22 Dec: did not hold on Jan-Sep. Slow ones did as well as fast ones there. See `docs/tradingview_review.md`.
 **See (MAIN):** price touched the zone, then stayed around or past it for more than 2 hours before closing back.
 **Do:** no trade. A real sweep snaps back fast. A slow one means price has accepted the new level.
 
