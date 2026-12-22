@@ -109,6 +109,7 @@ def export_trades(now):
     t["commission"] = t.in_comm + t.out_comm
     t["net_usd"] = (t.profit + t.swap + t.commission).round(2)
     t = t.reset_index().rename(columns={"position_id": "ticket"}).sort_values("open_time")[TRADE_COLS]
+    t[["open_price", "close_price", "original_sl", "original_tp"]] = t[["open_price", "close_price", "original_sl", "original_tp"]].round(3)
     t.to_csv(f, index=False)
     print(f"trades: {len(t)} closed since {START:%Y-%m-%d}, net ${t.net_usd.sum():.2f}")
     return [f]
