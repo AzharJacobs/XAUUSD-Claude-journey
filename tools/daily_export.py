@@ -24,7 +24,9 @@ import MetaTrader5 as mt5
 import pandas as pd
 
 SYMBOL = "XAUUSDm"
-START = dt.datetime(2026, 12, 18)
+UTC = dt.timezone.utc
+# timezone-aware: the MT5 library reads naive datetimes as PC local time (SAST), which would shift the range 2h
+START = dt.datetime(2026, 12, 18, tzinfo=UTC)
 TERMINAL = r"F:\MetaTrader\terminal64.exe"
 LOGS_SRC = os.path.join(os.environ.get("APPDATA", ""), "MetaQuotes", "Terminal", "Common", "Files")
 LOG_KINDS = ["trades", "signals", "shadow", "postexit", "events", "heartbeat"]
@@ -89,7 +91,7 @@ def export_trades(now):
     deals = deals[(deals.symbol == SYMBOL) & deals.type.isin([0, 1])]
     deals["time"] = pd.to_datetime(deals.time, unit="s")
     ins = deals[deals.entry == 0].set_index("position_id")
-    ins = ins[ins.time >= START]
+    ins = ins[ins.time >= START.replace(tzinfo=None)]
     outs = deals[deals.entry.isin([1, 3])].sort_values("time").groupby("position_id").agg(
         close_time=("time", "last"), close_price=("price", "last"), profit=("profit", "sum"),
         swap=("swap", "sum"), out_comm=("commission", "sum"), close_reason=("reason", "last"))
@@ -151,14 +153,14 @@ def main():
     a = ap.parse_args()
     os.makedirs(FWD, exist_ok=True)
     os.makedirs(LOGS, exist_ok=True)
-    now = dt.datetime.utcnow() + dt.timedelta(hours=1)  # a little past now so the live candle is included
+    now = dt.datetime.now(UTC) + dt.timedelta(hours=1)  # a little past now so the live candle is included
     connect()
     try:
         files = export_candles(now) + export_trades(now)
     finally:
         mt5.shutdown()
     files += copy_logs()
-    commit_push(files, dt.datetime.utcnow(), not a.no_push)
+    commit_push(files, dt.datetime.now(UTC), not a.no_push)
 
 
 if __name__ == "__main__":
