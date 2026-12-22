@@ -19,3 +19,17 @@
 - **What happened:** I noted the 2 Dec low (about 3571) but had no plan there. Price dipped to 3568, closed back over 3571 within minutes, and rose to 3622.
 - **Next time:** if a level is in my reading, it gets its own "if price does this, I do that", or a reason why not.
 - **Watch out:** this is easy to see afterwards. It was a buy in a falling market, right before US news. Times used: 0.
+
+## L3. Sell at the level when the push fails, do not wait for a far-away close (22 Dec, missed sell)
+- **What happened:** gold spiked to 3622 at 16:45, then failed again near 3616 at 17:35. A sell there (about 3607.5, SL about 3616.5) reached about 3586 by 19:30, roughly +2.4R.
+- **My mistake:** Plan A waited for a close under 3600 and put the SL above the whole spike. By then the entry was late and the SL was about $24.
+- **Next time:** after a spike, wait for a second push that fails lower. Sell the close back down, SL $1 above that second high.
+- **Watch out:** seen after the fact. Times used: 0.
+
+## Open question: is my news window too long?
+- On 22 Dec I blocked 15:00 to 17:30 for 17:00 news. The buy (about 3574 at 15:10, SL about 3567) started inside it and price later passed 3604.
+- One day is not enough to change it. For each blocked setup, note what it would have done, then decide.
+
+| Date | Blocked setup | Would have done |
+|---|---|---|
+| 22 Dec | Buy at the 3571 level, 15:10 | reached 3604, about +4R |
