@@ -10,4 +10,4 @@ Paper only. **Kept the same for 20 trades.** Lessons get written down, but nothi
 6. **Limits:** one try per level. Stop for the day after 2 losses. Close anything open at 22:00.
 7. **Big US news:** no new trades from 2 hours before to 30 minutes after. 5 minutes before: in profit = SL to entry, in loss = close. Log every setup this blocks.
 
-**Trades so far: 0 of 20**
+**Trades so far: 2 of 20** (0 wins, -2R)

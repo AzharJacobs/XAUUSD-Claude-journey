@@ -12,8 +12,9 @@
 | Date | Old way (guessed price) | New way ($3 past the level) |
 |---|---|---|
 | 22 Dec | no trade, 0R | -1R (stopped at about 14:40) |
+| 23 Dec | no trade, 0R | -1R (trade 1) |
 
-- **So far the new way is worse.** One trade only, so keep tracking it. Do not call it a fix.
+- **So far the new way is worse.** Two trades only, so keep tracking it. Do not call it a fix.
 
 ## L2. Make a plan for every level I write down (22 Dec, missed move)
 - **What happened:** I noted the 2 Dec low (about 3571) but had no plan there. Price dipped to 3568, closed back over 3571 within minutes, and rose to 3622.
@@ -33,3 +34,14 @@
 | Date | Blocked setup | Would have done |
 |---|---|---|
 | 22 Dec | Buy at the 3571 level, 15:10 | reached 3604, about +4R |
+| 23 Dec | None | - |
+
+## L4. Check the target when I write the plan, not at the entry (23 Dec, missed buy)
+- **What happened:** the 3568 level gave the best buy of the day (18:20, about +2.5R to 3598). I skipped it because I had written TP1 at 3583, almost on top of the entry.
+- **My mistake:** both setups enter $5 or more away from the turn, so a target $15 from the level is too close from the start.
+- **Next time:** when I write a level, check that TP1 leaves at least 1R after a normal entry. If not, use the next level as TP1 or write "no trade". This is planning, not a rule change.
+- **Watch out:** the same check would also have let in weaker trades. Times used: 0.
+
+## Seen again: selling the first pause of a strong push (23 Dec, trade 2)
+- I sold after gold had climbed about $44 from 3568 with hardly a pause. That is the EA's most common losing pattern (#14, #41, #60).
+- One trade. Log it each time and look again at 20 trades.
