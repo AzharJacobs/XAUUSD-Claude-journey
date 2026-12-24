@@ -122,7 +122,8 @@ for k,v in enumerate([
 ("22 Dec","No plan: the 2 Dec low near 3571","Missed. Price dipped to 3568 at 15:00, then rose about $54 to 3622","I wrote the level down but made no plan for it. My news window also started at 15:00","Every level I write down gets a plan, or a reason why not"),
 ("23 Dec","Trade 1: buy at 3583 (16:35, entry 3586.9, SL 3576.45)","Lost, -1R. Got to about +0.5R, then a second drop hit the SL","None by the rules. Price dropped once more before the real turn at 3568","Log it. Rules stay the same for 20 trades"),
 ("23 Dec","Trade 2: sell at 3612 (20:05, entry 3605.1, SL 3611.8)","Lost, -1R. Got to about +0.5R, then the climb carried on","I sold a strong climb at its first pause, like the EA does","Log it each time and look again at 20 trades"),
-("23 Dec","Buy at 3568 (18:20, entry about 3581.3)","Skipped. It would have made about +2.5R","I wrote the first target at 3583, almost on top of the entry","Check the target leaves at least 1R when I write the plan")]): row(s,5+k,v,True)
+("23 Dec","Buy at 3568 (18:20, entry about 3581.3)","Skipped. It would have made about +2.5R","I wrote the first target at 3583, almost on top of the entry","Check the target leaves at least 1R when I write the plan"),
+("24 Dec","Trade 3: buy at 3643 (15:35, entry about 3645.3, SL about 3637.0)","Lost, -1R. Got to about +0.2R, then fell","Bought a slide from 3662 that had not ended","Stop using these rules. They also failed on old data. Judge the EA's signals instead")]): row(s,5+k,v,True)
 # ---- Charts
 s=sheet("Charts","Every trade on the chart","Left: 1H picture. Right: 5m trade. Red box = entry to SL, green box = entry to TP, dashed line = the EA's level. Very long trades are cut off on the right.",[10]+[11]*14)
 for n in ns:

@@ -47,3 +47,12 @@ The EA does not do this. It is tracked here to compare after 40 trades. Why: `do
 |---|---|---|
 | F1 | +2.94 | about +2.12 |
 | F3 | -1.00 | +0.65 (reached +1.65R first) |
+
+## Update 24 Dec, from the MT5 audit
+
+| # | Opened | Closed | Setup | Side | R | With 50% off | TP at 1.25R |
+|---|---|---|---|---|---|---|---|
+| F5 | 22 Dec 17:55 | 23 Dec 17:18 | MAIN | SELL | +1.50 | +1.40 | +1.25 |
+| F6 | 24 Dec 05:10 | 24 Dec 05:58 | MAIN | SELL | -1.00 | -1.00 | -1.00 |
+
+**Forward test so far: 6 of 40 trades, 3 wins, +3.3R.** #78 to #84 side by side: `docs/audit_check.md`.
