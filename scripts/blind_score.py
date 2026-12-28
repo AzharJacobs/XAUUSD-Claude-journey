@@ -38,3 +38,7 @@ if __name__ == "__main__":
         if v: line(k, v)
     for h in ("now", "limit", "stop", "none"): line("order " + h, [n for n in clean if P[n]["how"] == h])
     for n in S: print(n, "" if n in clean else "(dropped)", (S[n]["t"] + Z).strftime("%d %b %H:%M"), S[n]["su"], "B" if S[n]["d"] > 0 else "S", P[n]["ty"], P[n]["how"], f"EA {ea[n]:+.1f}", "mine", "-" if my[n] is None else f"{my[n]:+.1f}")
+    print("--- all 60 (some charts leaked later prices, direction only)"); line("all", list(S)); line("should work", [n for n in S if P[n]["ty"] in "ABD"]); line("should fail", [n for n in S if P[n]["ty"] not in "ABD"])
+    for k in "ABDCEFG": line(k, [n for n in S if P[n]["ty"] == k])
+    for h in ("now", "limit", "stop", "none"): line("order " + h, [n for n in S if P[n]["how"] == h])
+    import json; json.dump([dict(n=n, t=(S[n]["t"] + Z).strftime("%Y-%m-%d %H:%M"), su=S[n]["su"], d=S[n]["d"], ea=ea[n], my=my[n], fair=n in clean, **P[n]) for n in S], open("journal/blind_read.json", "w"))

@@ -71,13 +71,21 @@ m = sheet("Market read", ["Trade", "Date", "Direction", "Status", "Result (R)", 
 for rg, mp in ((f"D2:D{R}", {"Won": "91D68B", "Lost": "F4ABAB"}), (f"C2:C{R}", {"Buy": "91D68B", "Sell": "F4ABAB"})):
     for k, col in mp.items(): m.conditional_formatting.add(rg, CellIsRule(operator="equal", formula=[f'"{k}"'], fill=PatternFill("solid", bgColor=col)))
 PB = {"A": ("Price shoots past an old high or low in a few candles, then a strong candle closes back inside", "On the strong candle back, or on the retest that stops lower (sell) or higher (buy)", "SL behind the retest once it forms. In a range, take profit at the other side. With the bigger move, hold part"),
-"B": ("Price reaches the level two or three times and each push is weaker", "After the second push fails, not the first", "SL behind the last failed push. Hold part while it stays unbroken"),
+"B": ("Price reaches the level two or three times and each push is weaker", "After the second push fails. Waiting for it did NOT pay in the blind test", "SL behind the last failed push. Hold part while it stays unbroken"),
 "C": ("Lower highs all the way down, or higher lows all the way up. No sudden spike, just step after step", "Not until the last lower high (buy) or higher low (sell) is broken", "If already in: get out when the first bounce stalls"),
 "D": ("Clear move, then a slow pause or a bounce into the gap that stops", "When the pause turns back with the move, best at its second try", "SL behind the pause and hold part. These can run the furthest"),
 "E": ("The big move is already done and price goes flat at the end of it", "Wait for a real bounce first", "If price is flat for 2 hours or holds the old low, get out"),
-"F": ("First stop inside a fast move, with obvious stops still sitting behind it", "Wait for the next push to take those stops and fail", "Out if price goes back past the entry. Look for the second try"),
+"F": ("First stop inside a fast move, with obvious stops still sitting behind it", "Unproven. In the blind test the EA won 4 of 7 of these and waiting lost", "Out if price goes back past the entry. Look for the second try"),
 "G": ("Big US news is minutes or hours away, or has just come out", "Leave it alone until price settles", "Take what is there before the news")}
 sheet("Playbook", ["Market", "How to recognise it live", "When to enter", "How to manage it", "Example trades"], (24, 46, 44, 48, 34), [[TYPES[k], *PB[k], ", ".join(f"#{n}" for n in sorted(READ) if READ[n][0] == k and n != 35)] for k in "ABDCEFG"])
+# ---- Blind read tab
+import json
+from datetime import datetime as DT
+B = sorted(json.load(open("journal/blind_read.json")), key=lambda q: q["t"]); k0 = lambda v: f"{v:+g}"
+PL = lambda q: "Stay out" if q["how"] == "none" else {"now": "Enter with the EA", "limit": f"Wait for ${k0(q['at'])}", "stop": f"Enter only on a break of ${k0(q['at'])}"}[q["how"]] + f". SL {k0(q['sl'])}, half off at {k0(q['t1'])}, rest at {k0(q['t2'])}"
+b = sheet("Blind read", ["Trade", "Date", "Direction", "Who was in control", "What I saw at the entry", "Market", "My plan ($ from the EA's entry)", "I expected the EA to", "EA result (R)", "My plan (R)", "Fair test"], (11, 11.2, 9, 27, 36, 26, 46, 13, 9, 9, 9),
+    [[f"{q['su']} B{q['n']}", DT.fromisoformat(q["t"]).replace(hour=0, minute=0), "Buy" if q["d"] > 0 else "Sell", q["who"], q["see"], TYPES[q["ty"]], PL(q), "Win" if q["ty"] in "ABD" else "Lose", q["ea"], "Not filled" if q["my"] is None else q["my"], "Yes" if q["fair"] else "No"] for q in B], {2: "ddd d mmm", 9: "+0.0;-0.0;0.0", 10: "+0.0;-0.0;0.0"})
+for op, col in (("greaterThan", "91D68B"), ("lessThan", "F4ABAB")): b.conditional_formatting.add(f"I2:I{len(B) + 1}", CellIsRule(operator=op, formula=["0"], fill=PatternFill("solid", bgColor=col)))
 wb.save("journal/ZoneSweep journal.xlsx")
 if __name__ == "__main__":
     w = [q for q in T.values() if q["r"] > 0 and q["ok"]]; x = sorted(q["run"] or 0 for q in w); print("winners", len(w), "median run", x[len(x) // 2], "ran past TP by 0.7R+", sum((q["run"] or 0) > q["r"] + .7 for q in w))
