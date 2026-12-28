@@ -56,6 +56,28 @@ for rg, m in ((f"M2:M{R}", {"Won": "91D68B", "Lost": "F4ABAB", "Breakeven": "FAB
     for k, col in m.items(): s.conditional_formatting.add(rg, CellIsRule(operator="equal", formula=[f'"{k}"'], fill=PatternFill("solid", bgColor=col)))
 for rg, l in ((f"M2:M{R}", "Planned,Not triggered,Open,Won,Lost,Breakeven"), (f"E2:E{R}", "Buy,Sell")): v = DataValidation(type="list", formula1=f'"{l}"', allow_blank=True); v.add(rg); s.add_data_validation(v)
 s.freeze_panes = "B2"; s.page_setup.orientation = "landscape"; s.page_setup.fitToWidth = 1; s.page_setup.fitToHeight = 0; s.sheet_properties.pageSetUpPr = __import__("openpyxl").worksheet.properties.PageSetupProperties(fitToPage=True); s.print_title_rows = "1:1"
+# ---- Market read + Playbook tabs
+from market_read import READ, TYPES
+def sheet(title, hd, ws, rows, fmt={}):
+    w = wb.create_sheet(title)
+    for i, (h, k) in enumerate(zip(hd, ws), 1): c = w.cell(1, i, h); c.font = A(b=True); c.fill = PatternFill("solid", fgColor="F3F3F3"); c.alignment = wr; w.column_dimensions[chr(64 + i)].width = k
+    for r, row in enumerate(rows, 2):
+        for i, v in enumerate(row, 1): c = w.cell(r, i, v); c.font = A(); c.alignment = wr; c.number_format = fmt.get(i, "General")
+        w.row_dimensions[r].height = max(-(-len(str(v)) * 1.15 // k) for i, (v, k) in enumerate(zip(row, ws), 1) if i not in fmt) * 13 + 5
+    w.freeze_panes = "B2"; w.page_setup.orientation = "landscape"; w.page_setup.fitToHeight = 0; w.sheet_properties.pageSetUpPr = __import__("openpyxl").worksheet.properties.PageSetupProperties(fitToPage=True); w.print_title_rows = "1:1"
+    return w
+m = sheet("Market read", ["Trade", "Date", "Direction", "Status", "Result (R)", "Market", "Who was in control", "What price was doing at the level", "First sign it was working or failing (SAST)", "Better entry (hindsight)", "Better management (hindsight)"], (11, 11.2, 9, 8, 9, 18, 30, 34, 36, 34, 38),
+    [[f"{T[n]['su']} #{n}", T[n]["o"].replace(hour=0, minute=0), "Buy" if T[n]["d"] > 0 else "Sell", "Won" if T[n]["r"] > 0 else "Lost", T[n]["r"], TYPES[READ[n][0]], *READ[n][1:]] for n in sorted(T)], {2: "ddd d mmm", 5: "+0.0;-0.0;0.0"})
+for rg, mp in ((f"D2:D{R}", {"Won": "91D68B", "Lost": "F4ABAB"}), (f"C2:C{R}", {"Buy": "91D68B", "Sell": "F4ABAB"})):
+    for k, col in mp.items(): m.conditional_formatting.add(rg, CellIsRule(operator="equal", formula=[f'"{k}"'], fill=PatternFill("solid", bgColor=col)))
+PB = {"A": ("Price shoots past an old high or low in a few candles, then a strong candle closes back inside", "On the strong candle back, or on the retest that stops lower (sell) or higher (buy)", "SL behind the retest once it forms. In a range, take profit at the other side. With the bigger move, hold part"),
+"B": ("Price reaches the level two or three times and each push is weaker", "After the second push fails, not the first", "SL behind the last failed push. Hold part while it stays unbroken"),
+"C": ("Lower highs all the way down, or higher lows all the way up. No sudden spike, just step after step", "Not until the last lower high (buy) or higher low (sell) is broken", "If already in: get out when the first bounce stalls"),
+"D": ("Clear move, then a slow pause or a bounce into the gap that stops", "When the pause turns back with the move, best at its second try", "SL behind the pause and hold part. These can run the furthest"),
+"E": ("The big move is already done and price goes flat at the end of it", "Wait for a real bounce first", "If price is flat for 2 hours or holds the old low, get out"),
+"F": ("First stop inside a fast move, with obvious stops still sitting behind it", "Wait for the next push to take those stops and fail", "Out if price goes back past the entry. Look for the second try"),
+"G": ("Big US news is minutes or hours away, or has just come out", "Leave it alone until price settles", "Take what is there before the news")}
+sheet("Playbook", ["Market", "How to recognise it live", "When to enter", "How to manage it", "Example trades"], (24, 46, 44, 48, 34), [[TYPES[k], *PB[k], ", ".join(f"#{n}" for n in sorted(READ) if READ[n][0] == k and n != 35)] for k in "ABDCEFG"])
 wb.save("journal/ZoneSweep journal.xlsx")
 if __name__ == "__main__":
     w = [q for q in T.values() if q["r"] > 0 and q["ok"]]; x = sorted(q["run"] or 0 for q in w); print("winners", len(w), "median run", x[len(x) // 2], "ran past TP by 0.7R+", sum((q["run"] or 0) > q["r"] + .7 for q in w))
