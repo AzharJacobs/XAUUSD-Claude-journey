@@ -56,3 +56,20 @@ The EA does not do this. It is tracked here to compare after 40 trades. Why: `do
 | F6 | 24 Dec 05:10 | 24 Dec 05:58 | MAIN | SELL | -1.00 | -1.00 | -1.00 |
 
 **Forward test so far: 6 of 40 trades, 3 wins, +3.3R.** #78 to #84 side by side: `docs/audit_check.md`.
+
+## Update 29 Dec, from the MT5 summary report
+
+The report gives times and dollars only. Entry, SL and TP marked ~ are read from TradingView and still need the History report. R is estimated.
+
+| # | Opened | Closed | Setup (my read) | Side | Entry | SL | TP | USD | R | With 50% off | TP at 1.25R |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| F7 | ~10:30 | 10:40-11:00 | MAIN | SELL | ~3616 | ~3623 | ~3601 | -19.87 | ~-1.0 | ~-1.0 | ~-1.0 |
+| F8 | ~13:05 | 16:20-16:40 | MAIN | BUY | ~3596 | ~3583 | ~3616 | -13.95 | ~-1.0 | ~-1.0 | ~-1.0 |
+| F9 | ~15:40 | 17:20-17:40 | FVG | SELL | ~3592 | ~3606 | ~3565 | +27.23 | ~+2.0 | ~+2.0 | ~+1.25 |
+
+**Forward test so far: 9 of 40 trades, 4 wins, about +3.3R.** No trades on 28 Dec. Day: 0R, but -$6.59.
+
+- **F7:** right idea, too early. Stopped by the last push to 3624, then gold fell $75.
+- **F8:** bought the drop under the 04:00 low (3595). The bounce was weak, best only about +0.2R. Sellers were in control.
+- **F9:** sold the failed bounce to 3599, with the fall. Opened while F8 was still open, so a "never trade against its own trade" rule would have blocked the only winner.
+- **0R but down in dollars:** F9 risked about $13.60, not $25. At that SL size 0.02 lots is over $25, so the EA rounds down to 0.01. F7 risked about $20.
