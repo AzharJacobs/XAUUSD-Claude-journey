@@ -218,7 +218,9 @@
    "status": "Not triggered",
    "r": null,
    "what": "Withdrawn at 23:04 on 30 Dec, before any trigger (price 3520.7). Against the 1H trend, and 31 Dec is a thin market. Not counted in the results.",
-   "ahead": "Yes"
+   "ahead": "Yes",
+   "grade": null,
+   "grade_why": "Withdrawn before grades started"
   }
  ]
 }

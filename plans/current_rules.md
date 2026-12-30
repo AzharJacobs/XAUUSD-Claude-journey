@@ -26,6 +26,14 @@ A = the average 1H candle of the last 24 hours.
 - 5M chart, spread paid. SL and target in the same candle = Lost.
 - Results are kept apart for each setup. A setup I only saw afterwards goes in **Missed**.
 
+## Grades: can I tell the good trades from the bad?
+Every setup gets a grade **before entry**, with one line saying why. A = take it, B = unsure, C = would skip.
+- All grades are traded on paper, so C trades can be scored too.
+- If a setup could come between check-ins, I grade the level ahead ("if this low is swept: C, because...").
+- No grade before entry = left out of the grade test. A grade is never changed afterwards.
+- B is for real doubt, not a hiding place. If more than half are B, say so in Reviews.
+- **First look at 20 graded trades:** A must beat C by 0.5R or more per trade. **Decision at 50:** the gap must still be there. Only then does it go into the pipeline.
+
 ## What the old data says (R per trade)
 | | Sep-Dec | Jan-Sep |
 |---|---|---|
