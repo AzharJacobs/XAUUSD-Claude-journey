@@ -73,3 +73,11 @@ The report gives times and dollars only. Entry, SL and TP marked ~ are read from
 - **F8:** bought the drop under the 04:00 low (3595). The bounce was weak, best only about +0.2R. Sellers were in control.
 - **F9:** sold the failed bounce to 3599, with the fall. Opened while F8 was still open, so a "never trade against its own trade" rule would have blocked the only winner.
 - **0R but down in dollars:** F9 risked about $13.60, not $25. At that SL size 0.02 lots is over $25, so the EA rounds down to 0.01. F7 risked about $20.
+
+### Wed 30 Dec (up to 16:42): three moves, checked against the EA's rules
+Read from TradingView, not from the account. Prices are approximate.
+- **Up 3531 to 3573 (03:00 to 08:25):** swept the 29 Dec 21:00 low (3537.4) and closed back. Skipped as a weak zone: price had only bounced about $11 from it. A buy near 3539 would have reached +$15.
+- **Down 3573 to 3522 (08:25 to 15:25):** closed back under the 03:00 high (3556.7) near 10:45. Skipped as a weak zone: price had only dropped about $10 from it. A sell near 3556, SL 3574, would have reached 1.5R near 14:25.
+- **Up 3522 to 3551 (15:25 to 16:15):** swept the 03:00 low (3530.8). Skipped as a major swing. The first close back was near 14:40, so SL 3526 would have been hit before the real turn.
+- **FVG, borderline:** 29 Dec 17:00 gap (3567 to 3574.7). The candle body looks just under the size rule. If Exness counted it, a sell near 3566 around 07:40 reached +2R near 12:25.
+- **Keep the filters:** on Jan-Sep the skipped signals lost 22.9R and 7.5R (`docs/older_candles_results.md`).
