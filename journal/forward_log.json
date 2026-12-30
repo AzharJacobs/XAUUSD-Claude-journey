@@ -1,6 +1,12 @@
 {
  "lessons": [
   [
+   "30 Dec",
+   "The 1H trend rule fits the break setup, not the sweep and snap back.",
+   "ZoneSweep MAIN: most profit came against the 1H trend",
+   "Held in both periods for the sweep. Few trades for the break"
+  ],
+  [
    "28 Dec",
    "The first bounce tells you almost nothing. Wait for a retest that fails, then the break.",
    "980 highs and lows, 30 Dec study",
@@ -188,6 +194,13 @@
    "About 7 in 10 turns: push, bounce, failed retest, break",
    "I had looked at levels and first bounces",
    "Rules v2: enter on the break"
+  ],
+  [
+   "30 Dec",
+   "Only trade with the 1H trend, all setups",
+   "Sweep: +0.7R of 12.6R and +10.4R of 33.9R left. Break: same or better per trade",
+   "One rule does not fit both setups",
+   "Rules v3: sweep is setup 1, trend rule only on the break setup"
   ]
  ],
  "plans": [
@@ -202,9 +215,9 @@
    "entry": 3537.3,
    "sl": 3516.8,
    "tp": 3578.3,
-   "status": "Planned",
+   "status": "Not triggered",
    "r": null,
-   "what": "Buy only after a 5M candle closes above 3537.2. Entry, SL distance and target shift with the real entry price. Dead under 3513.7 or after about 20:40 on 31 Dec.",
+   "what": "Withdrawn at 23:04 on 30 Dec, before any trigger (price 3520.7). Against the 1H trend, and 31 Dec is a thin market. Not counted in the results.",
    "ahead": "Yes"
   }
  ]

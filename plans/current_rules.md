@@ -1,29 +1,35 @@
-# Current gold rules (v2, from 31 Dec 2026)
+# Current gold rules (v3, 30 Dec 2026, before the first trade)
 
-Paper only. ZoneSweepEA stays unchanged. **Fixed for 20 closed trades**, then reviewed. Read this and the Lessons tab before every plan.
+Paper only. ZoneSweepEA stays unchanged. **Fixed until 20 closed trades**, then reviewed. Read this and the Lessons tab before every plan.
 
-## The one setup: the turn after a failed retest
+## Setup 1 (main): sweep and snap back
+Same rules as ZoneSweep MAIN (`docs/ea_rules.md`), including its skip rules.
+1. Price goes $3 or more past an untouched 1H swing high or low.
+2. A 5M candle closes back over the level within 6 hours. Enter at the next candle.
+3. SL $1 past the furthest point, skip if over $25. Target: $15 or 1.5R, whichever is bigger.
+- **No 1H trend rule here.** Two thirds or more of its money came from trades against the 1H trend.
+- **What I add:** my read, written before the entry where I can: who is in control, fast or slow arrival, how sure I am. The trade counts either way. This tests if my reading can tell its good trades from its bad ones.
+
+## Setup 2: break after a failed retest, only with the 1H trend
 A = the average 1H candle of the last 24 hours.
-1. **Push:** price makes a new 12-hour high or low.
-2. **First bounce:** a 5M candle closes 0.75A or more away from it. Do nothing yet.
-3. **Retest:** price gives back half or more of the bounce but does not break the high or low.
-4. **Break = entry:** a 5M candle closes past the first bounce. Enter at the next candle.
-5. **SL:** $1 past the retest. Skip if the SL is under $3 or over $25 away.
-6. **Target:** 2R, all out. No half off, no moving the SL.
-7. **Dead** if the high or low breaks, or 24 hours after the first bounce.
+1. New 12-hour high or low, then a 5M close 0.75A or more away from it.
+2. Price gives back half or more of that bounce but does not break the high or low.
+3. A 5M candle closes past the first bounce. Enter at the next candle.
+4. SL $1 past the retest, $3 to $25 wide. Target 2R.
+5. **1H trend rule:** buy only if the last closed 1H candle is above the 1H 50 EMA, sell only if below.
+6. Dead if the high or low breaks, or 24 hours after the first bounce.
 
-These are the rules that were tested: +7.0R from 74 trades (Sep-Dec) and +10.0R from 179 (Jan-Sep), 35-36% wins against 33% for luck. A small lead, not proof. Expect about 2 losses for every win.
-
-## What I write before every entry
-- Who is in control, and which step the market is in.
-- What would prove me wrong.
-- How sure I am: low, medium or high. This does not change the trade. It shows whether my reading adds anything.
-- Big US news within 2 hours: mark it, still take the trade. Compare later.
-
-## Scoring
+## Both
+- No new trades on 31 Dec (thin market). Gold is closed on 1 Jan.
+- No half off and no moving the SL.
+- US news within 2 hours: mark it, still take the trade. Compare later.
 - 5M chart, spread paid. SL and target in the same candle = Lost.
-- A plan written before the break = Ahead. A setup I only saw afterwards goes in **Missed**, never in the results.
-- Compare with ZoneSweepEA over the same days.
+- Results are kept apart for each setup. A setup I only saw afterwards goes in **Missed**.
 
-## Being watched, not used
-Fast against slow arrival, TP at 1.25R and 50% off for the EA, trades the EA skips.
+## What the old data says (R per trade)
+| | Sep-Dec | Jan-Sep |
+|---|---|---|
+| Setup 1 | 52 trades, +12.6R | 197 trades, +33.9R |
+| Setup 1, only with the 1H trend | 12, +0.7R | 62, +10.4R |
+| Setup 2, no trend rule | 74, +7.0R | 179, +10.0R |
+| Setup 2, only with the 1H trend | 16, +2.0R | 32, +10.0R |
