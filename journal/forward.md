@@ -86,3 +86,7 @@ Read from TradingView, not from the account. Prices are approximate.
 - **Buy 3537 to 3566:** the 29 Dec 21:30 low, swept to about 3530.7 at 03:05 and retested at 03:25 (low about 3534.7, closed back above). Entry after that candle near 3539, SL near 3529.7, target 3566 hit about 07:35: about +2.8R. An SL at 3530.7 sits on the exact low.
 - **Sell 3571 to 3530.7:** old support near 3568 (held 22 and 23 Dec, broke 29 Dec) retested from below at 08:20. High 3573. SL above the zone near 3579.6, target reached about 14:25: about +4.7R.
 - **The EA has no version of the sell.** A swing low is only ever a buy zone for it.
+
+### Wed 30 Dec, evening
+- Up to 3559 at 17:05, then down to 3513.7 by about 19:50. Fed minutes at 21:00: spike to 3537.2 (21:15), back to 3517.8 (22:10), about 3522 at 22:57.
+- First plan under rules v2 written at 22:57: G1, buy only on a 5M close above 3537.2.

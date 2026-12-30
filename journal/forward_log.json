@@ -1,0 +1,211 @@
+{
+ "lessons": [
+  [
+   "28 Dec",
+   "The first bounce tells you almost nothing. Wait for a retest that fails, then the break.",
+   "980 highs and lows, 30 Dec study",
+   "Small plus in both periods"
+  ],
+  [
+   "30 Dec",
+   "A level shows where to watch. It is not the reason price turns.",
+   "30 Dec sell at 3571; broken-level test",
+   "Holds: level alone lost in both periods"
+  ],
+  [
+   "28 Dec",
+   "Steady steps up or down are not a sweep. The move is still going.",
+   "#2, #11, #43",
+   "Good for reading. Failed as a skip rule"
+  ],
+  [
+   "28 Dec",
+   "After a huge move, do not sell the floor. Wait for a real bounce.",
+   "#46 (lost), #47 (won)",
+   "Not tested"
+  ],
+  [
+   "28 Dec",
+   "A fast start is a good sign: half the risk in our favour within 30 minutes.",
+   "Fast 62% won, slow 24%",
+   "Holds. But closing every slow trade made less"
+  ],
+  [
+   "28 Dec",
+   "Price that runs fast into a level snaps back better than a slow slide.",
+   "B8, B41, B52, B54; B10, B19, B26, B49",
+   "Better on unseen trades, not proven. Watching"
+  ],
+  [
+   "28 Dec",
+   "Do not wait for a better price once the setup is there.",
+   "Blind read: 13 filled, 2 won",
+   "Failed: waiting lost 9.4R"
+  ],
+  [
+   "28 Dec",
+   "Holding longer looks great afterwards. Keep the planned target.",
+   "#54 ran to 13.7R",
+   "Failed: +36.1R against +42.9R on Jan-Sep"
+  ],
+  [
+   "23 Dec",
+   "Do not sell the first pause of a strong push.",
+   "#14, #41, #60, #84, my trade on 23 Dec",
+   "Seen often. Not a rule"
+  ],
+  [
+   "28 Dec",
+   "Big profit before a weekend or US news can vanish. Note it before it happens.",
+   "#78, #38, #67",
+   "Closing before weekends made no difference"
+  ],
+  [
+   "22 Dec",
+   "Make a plan for every level I write down, or write why not.",
+   "22 Dec low at 3571",
+   "Planning habit"
+  ],
+  [
+   "23 Dec",
+   "Check the target when I write the plan, not at the entry.",
+   "23 Dec buy at 3568",
+   "Planning habit"
+  ],
+  [
+   "30 Dec",
+   "Keep the EA's skip rules on, even when they skip a winner.",
+   "30 Dec, two winners skipped",
+   "Skipped trades lost about 30R on Jan-Sep"
+  ],
+  [
+   "29 Dec",
+   "Do not block a trade only because it is against an open one.",
+   "29 Dec: the only winner was one",
+   "Blocking made no real difference"
+  ],
+  [
+   "29 Dec",
+   "R and dollars can differ. Small lots get rounded down.",
+   "29 Dec: 0R but -$6.59",
+   "Fact"
+  ],
+  [
+   "28 Dec",
+   "A call made after the result proves nothing. Write it before.",
+   "Blind read: my plans +3.9R, EA +19.4R",
+   "Always"
+  ]
+ ],
+ "missed": [
+  [
+   "22 Dec",
+   "15:10",
+   "3571 to 3622 (+$51)",
+   "2 Dec low near 3571, dipped to 3568",
+   "No plan there",
+   "I wrote the level down but made no plan for it",
+   "Every level gets a plan"
+  ],
+  [
+   "22 Dec",
+   "17:35",
+   "3616 to 3586 (-$30)",
+   "Second push failed at 3616, under 3622",
+   "Sell only under 3600",
+   "Waited for a close that was too far away",
+   "Use the failed retest, SL behind it"
+  ],
+  [
+   "23 Dec",
+   "18:20",
+   "3568 to 3598 (+$30)",
+   "3568 again",
+   "Buy planned, target 3583",
+   "Target was too close to the entry, so I skipped it",
+   "Check the target while planning"
+  ],
+  [
+   "30 Dec",
+   "03:30",
+   "3531 to 3573 (+$42)",
+   "Retest held at 3534.7 (03:25)",
+   "No plan, no check-in",
+   "Nobody was watching. The EA skipped it as a weak level",
+   "08:30 check-in maps the night"
+  ],
+  [
+   "30 Dec",
+   "10:45",
+   "3573 to 3522 (-$51)",
+   "Retest failed at 3568 (10:00)",
+   "No plan, no check-in",
+   "Same. This was the turn setup, step by step",
+   "10:30 check-in"
+  ],
+  [
+   "30 Dec",
+   "15:25",
+   "3522 to 3559 (+$37)",
+   "Straight up, no retest",
+   "No plan",
+   "No second chance, so the new setup would not take it",
+   "None. About 3 in 10 turns go straight"
+  ]
+ ],
+ "reviews": [
+  [
+   "24 Dec",
+   "My rules v1",
+   "3 trades, 0 won, -3R. Failed on Jan-Sep too (-11.5R)",
+   "I used them before testing them",
+   "Stopped. Test first, then use"
+  ],
+  [
+   "28 Dec",
+   "84 EA trades, read one by one",
+   "Clear stories, but written after the result",
+   "The perfect split was hindsight",
+   "Write calls before the result"
+  ],
+  [
+   "28 Dec",
+   "Blind read, 60 old trades",
+   "EA +19.4R, my plans +3.9R. Only 19 a fair test",
+   "Waiting for better prices, taking half off",
+   "No waiting, full target"
+  ],
+  [
+   "29 Dec",
+   "EA day: 3 trades, 1 won, 0R, -$6.59",
+   "Sell too early, buy against a strong fall, sell with the fall won",
+   "Buy was in the wrong market",
+   "Write who is in control first"
+  ],
+  [
+   "30 Dec",
+   "How gold turns, 980 highs and lows",
+   "About 7 in 10 turns: push, bounce, failed retest, break",
+   "I had looked at levels and first bounces",
+   "Rules v2: enter on the break"
+  ]
+ ],
+ "plans": [
+  {
+   "id": "G1",
+   "date": "2026-12-30",
+   "time": "22:57",
+   "setup": "Turn: failed retest, then break",
+   "dir": "Buy",
+   "zone": "3,513.7 low, retest 3,517.8",
+   "why": "New low 3513.7 at about 19:50. First bounce to 3537.2 after the Fed minutes (21:15). Retest held at 3517.8 (22:10). Sellers still have the bigger move, so this is against the trend. Low confidence. Wrong if 3513.7 breaks.",
+   "entry": 3537.3,
+   "sl": 3516.8,
+   "tp": 3578.3,
+   "status": "Planned",
+   "r": null,
+   "what": "Buy only after a 5M candle closes above 3537.2. Entry, SL distance and target shift with the real entry price. Dead under 3513.7 or after about 20:40 on 31 Dec.",
+   "ahead": "Yes"
+  }
+ ]
+}

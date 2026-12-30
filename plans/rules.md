@@ -1,4 +1,4 @@
-# My gold rules (v1, from 23 Dec 2026)
+# My gold rules (v1, 23-24 Dec 2026). STOPPED. Use `plans/current_rules.md`
 
 Paper only. **Kept the same for 20 trades.** Lessons get written down, but nothing here changes before then. Ideas, not proven.
 

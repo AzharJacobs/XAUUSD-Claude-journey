@@ -86,6 +86,19 @@ PL = lambda q: "Stay out" if q["how"] == "none" else {"now": "Enter with the EA"
 b = sheet("Blind read", ["Trade", "Date", "Direction", "Who was in control", "What I saw at the entry", "Market", "My plan ($ from the EA's entry)", "I expected the EA to", "EA result (R)", "My plan (R)", "Fair test"], (11, 11.2, 9, 27, 36, 26, 46, 13, 9, 9, 9),
     [[f"{q['su']} B{q['n']}", DT.fromisoformat(q["t"]).replace(hour=0, minute=0), "Buy" if q["d"] > 0 else "Sell", q["who"], q["see"], TYPES[q["ty"]], PL(q), "Win" if q["ty"] in "ABD" else "Lose", q["ea"], "Not filled" if q["my"] is None else q["my"], "Yes" if q["fair"] else "No"] for q in B], {2: "ddd d mmm", 9: "+0.0;-0.0;0.0", 10: "+0.0;-0.0;0.0"})
 for op, col in (("greaterThan", "91D68B"), ("lessThan", "F4ABAB")): b.conditional_formatting.add(f"I2:I{len(B) + 1}", CellIsRule(operator=op, formula=["0"], fill=PatternFill("solid", bgColor=col)))
+# ---- Forward tabs, all from journal/forward_log.json
+LOG = json.load(open("journal/forward_log.json"))
+DD = lambda s: DT.strptime(s + (" 2026" if s.split()[1] in ("Nov", "Dec") else " 2027"), "%d %b %Y")
+g = sheet("Plans", ["Plan", "Date", "Time (SAST)", "Setup", "Direction", "Zone", "Why this zone", "Entry", "SL", "TP", "Risk (pts)", "Status", "Result (R)", "What happened", "Written before the break"], (7, 11.2, 8, 20, 9, 18, 46, 9.5, 9.5, 9.5, 8, 11, 9, 48, 11),
+    [[q["id"], DT.fromisoformat(q["date"]), q["time"], q["setup"], q["dir"], q["zone"], q["why"], q["entry"], q["sl"], q["tp"], f"=ABS(H{i}-I{i})", q["status"], q["r"], q["what"], q["ahead"]] for i, q in enumerate(LOG["plans"], 2)], {2: "ddd d mmm", 8: "#,##0.0", 9: "#,##0.0", 10: "#,##0.0", 11: "0.0", 13: "+0.0;-0.0;0.0"})
+g.freeze_panes = "C2"
+v = DataValidation(type="list", formula1='"Planned,Not triggered,Open,Won,Lost,Breakeven"', allow_blank=True); v.add("L2:L400"); g.add_data_validation(v)
+for rg, mp in (("L2:L400", {"Won": "91D68B", "Lost": "F4ABAB", "Breakeven": "FAB219", "Open": "9EC5F4"}), ("E2:E400", {"Buy": "91D68B", "Sell": "F4ABAB"})):
+    for k, col in mp.items(): g.conditional_formatting.add(rg, CellIsRule(operator="equal", formula=[f'"{k}"'], fill=PatternFill("solid", bgColor=col)))
+sheet("Lessons", ["Date", "Lesson (read before planning each day)", "From trade", "Tested?"], (11.2, 70, 36, 42), [[DD(q[0]), *q[1:]] for q in LOG["lessons"]], {1: "ddd d mmm"})
+sheet("Missed", ["Date", "Time (SAST)", "Move", "Where it really turned", "My plan", "Why I missed", "Fix to test"], (11.2, 9, 24, 36, 26, 42, 36), [[DD(q[0]), *q[1:]] for q in LOG["missed"]], {1: "ddd d mmm"})
+sheet("Reviews", ["Date", "What I reviewed", "Result", "What went wrong or was learned", "What changed"], (11.2, 32, 50, 42, 34), [[DD(q[0]), *q[1:]] for q in LOG["reviews"]], {1: "ddd d mmm"})
+wb._sheets = [wb[n] for n in ("Journal", "Plans", "Lessons", "Missed", "Reviews", "Market read", "Playbook", "Blind read")]
 wb.save("journal/ZoneSweep journal.xlsx")
 if __name__ == "__main__":
     w = [q for q in T.values() if q["r"] > 0 and q["ok"]]; x = sorted(q["run"] or 0 for q in w); print("winners", len(w), "median run", x[len(x) // 2], "ran past TP by 0.7R+", sum((q["run"] or 0) > q["r"] + .7 for q in w))
