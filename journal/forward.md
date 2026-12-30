@@ -81,3 +81,8 @@ Read from TradingView, not from the account. Prices are approximate.
 - **Up 3522 to 3551 (15:25 to 16:15):** swept the 03:00 low (3530.8). Skipped as a major swing. The first close back was near 14:40, so SL 3526 would have been hit before the real turn.
 - **FVG, borderline:** 29 Dec 17:00 gap (3567 to 3574.7). The candle body looks just under the size rule. If Exness counted it, a sell near 3566 around 07:40 reached +2R near 12:25.
 - **Keep the filters:** on Jan-Sep the skipped signals lost 22.9R and 7.5R (`docs/older_candles_results.md`).
+
+**Azhar's chart read, 30 Dec (marked afterwards, so hindsight):**
+- **Buy 3537 to 3566:** the 29 Dec 21:30 low, swept to about 3530.7 at 03:05 and retested at 03:25 (low about 3534.7, closed back above). Entry after that candle near 3539, SL near 3529.7, target 3566 hit about 07:35: about +2.8R. An SL at 3530.7 sits on the exact low.
+- **Sell 3571 to 3530.7:** old support near 3568 (held 22 and 23 Dec, broke 29 Dec) retested from below at 08:20. High 3573. SL above the zone near 3579.6, target reached about 14:25: about +4.7R.
+- **The EA has no version of the sell.** A swing low is only ever a buy zone for it.
