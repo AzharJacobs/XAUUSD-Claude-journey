@@ -7,7 +7,7 @@ Same rules as ZoneSweep MAIN (`docs/ea_rules.md`), including its skip rules.
 1. Price goes $3 or more past an untouched 1H swing high or low.
 2. A 5M candle closes back over the level within 6 hours. Enter at the next candle.
 3. SL $1 past the furthest point, skip if over $25. Target: $15 or 1.5R, whichever is bigger.
-- **No 1H trend rule here.** Two thirds or more of its money came from trades against the 1H trend.
+- **No 1H trend rule here.** Most of its money came from trades against the 1H trend (80% on Sep-Dec, 63% on Jan-Sep).
 - **What I add:** my read, written before the entry where I can: who is in control, fast or slow arrival, how sure I am. The trade counts either way. This tests if my reading can tell its good trades from its bad ones.
 
 ## Setup 2: break after a failed retest, only with the 1H trend
