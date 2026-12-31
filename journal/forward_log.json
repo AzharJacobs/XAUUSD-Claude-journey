@@ -174,7 +174,16 @@
    "Retest failed at 3574 (11:25), under the 3580 high, then broke 3557",
    "No new trades (thin market)",
    "Rest day by the rules",
-   "None. Check at 18:15 how far it ran"
+   "None. A sell near 3554 would have lost: price passed 3575 at about 16:00"
+  ],
+  [
+   "31 Dec",
+   "15:40",
+   "3551 to 3591 (+$40)",
+   "Second low held (3550.6 at 15:20, above 3548.4), then broke 3563 at about 15:40",
+   "No new trades (thin market)",
+   "Rest day. I read sellers in control at 14:30, which was wrong",
+   "Not one of the two setups (3548 was no 12-hour low). Note how often this happens"
   ]
  ],
  "reviews": [
