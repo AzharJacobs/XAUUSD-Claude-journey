@@ -97,3 +97,4 @@ Read from TradingView, not from the account. Prices are approximate.
 - **ZoneSweep:** a MAIN buy near 3516 was possible (SL about 3508, target about 3531 by 03:50). It may have been skipped as a major swing. Needs the report to confirm.
 - **Now (08:30):** 3567. Dip to 3557 at 07:30, bounce to 3571 at 08:00. Buyers won the night, but the bigger move since 24 Dec is still down.
 - **Levels:** 3580 (night high), 3557 (07:30 low), 3509 (night low). US jobless claims at 15:30.
+- **10:30:** 3567, unchanged. Highs are getting lower (3580, 3573.6 at 09:00) but 3557 held; dip to 3559 at 09:45 was bought. Resting. No trades today.
