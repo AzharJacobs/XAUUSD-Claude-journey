@@ -90,3 +90,10 @@ Read from TradingView, not from the account. Prices are approximate.
 ### Wed 30 Dec, evening
 - Up to 3559 at 17:05, then down to 3513.7 by about 19:50. Fed minutes at 21:00: spike to 3537.2 (21:15), back to 3517.8 (22:10), about 3522 at 22:57.
 - First plan under rules v2 written at 22:57: G1, buy only on a 5M close above 3537.2.
+
+### Thu 31 Dec, 08:30 check-in (reading only, no trades today)
+- **Night:** low 3509.2 at 03:00, just under the 30 Dec low (3513.7), closed back above at 03:05, then straight up to 3579.6 (about 06:05). The strongest part was 04:40 to 05:00.
+- **G1 (withdrawn):** would not have triggered. 3513.7 broke at 03:00 before price reached 3537.2.
+- **ZoneSweep:** a MAIN buy near 3516 was possible (SL about 3508, target about 3531 by 03:50). It may have been skipped as a major swing. Needs the report to confirm.
+- **Now (08:30):** 3567. Dip to 3557 at 07:30, bounce to 3571 at 08:00. Buyers won the night, but the bigger move since 24 Dec is still down.
+- **Levels:** 3580 (night high), 3557 (07:30 low), 3509 (night low). US jobless claims at 15:30.

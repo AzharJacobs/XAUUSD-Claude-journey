@@ -157,6 +157,15 @@
    "No plan",
    "No second chance, so the new setup would not take it",
    "None. About 3 in 10 turns go straight"
+  ],
+  [
+   "31 Dec",
+   "03:10",
+   "3509 to 3580 (+$71)",
+   "Swept the 30 Dec low (3513.7) at 03:00, closed back at 03:05, then straight up",
+   "No new trades (thin market)",
+   "Rest day by the rules, and the low came before the first check-in",
+   "Grade nearby levels at 18:15 for the night. Idea: the 03:00 low, 2 nights in a row"
   ]
  ],
  "reviews": [
@@ -201,6 +210,13 @@
    "Sweep: +0.7R of 12.6R and +10.4R of 33.9R left. Break: same or better per trade",
    "One rule does not fit both setups",
    "Rules v3: sweep is setup 1, trend rule only on the break setup"
+  ],
+  [
+   "31 Dec",
+   "Lows at 03:05 on 30 Dec and 03:00 on 31 Dec: is 03:00 a pattern?",
+   "Sweep trades entered 03:00-04:00: 6 for -0.4R (Sep-Dec), 11 for +3.5R (Jan-Sep)",
+   "Only 17 trades, and the two periods disagree",
+   "No rule. Keep noting it"
   ]
  ],
  "plans": [

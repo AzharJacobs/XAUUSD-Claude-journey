@@ -14,5 +14,5 @@
 - Friday: week review. After 20 graded trades: compare A with C and review the rules.
 
 **08:30:** score the night, mark US news for the day, set the other four check-ins and the next market day's 08:30.
-**18:15:** close the day in two or three lines. Send the Excel on Fridays or when he asks.
+**18:15:** close the day in two or three lines. Grade the nearest levels for the night, because lows and highs often come before 08:30. Send the Excel on Fridays or when he asks.
 **Messages:** short. SAST only. If nothing changed, one line. Never place trades or change the EA.
