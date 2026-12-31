@@ -98,3 +98,4 @@ Read from TradingView, not from the account. Prices are approximate.
 - **Now (08:30):** 3567. Dip to 3557 at 07:30, bounce to 3571 at 08:00. Buyers won the night, but the bigger move since 24 Dec is still down.
 - **Levels:** 3580 (night high), 3557 (07:30 low), 3509 (night low). US jobless claims at 15:30.
 - **10:30:** 3567, unchanged. Highs are getting lower (3580, 3573.6 at 09:00) but 3557 held; dip to 3559 at 09:45 was bought. Resting. No trades today.
+- **14:30:** 3556. Failed again at 3574 (11:25), broke 3557 at about 12:15, low 3548.4 (12:55). Bounce stopped at 3563 (13:35). Sellers are taking back control: 3580, 3574, 3563. For the record only, not a trade: a break sell near 3554, SL 3575, 2R at about 3512. 1H trend rule not checked. US claims at 15:30.
