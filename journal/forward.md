@@ -100,3 +100,6 @@ Read from TradingView, not from the account. Prices are approximate.
 - **10:30:** 3567, unchanged. Highs are getting lower (3580, 3573.6 at 09:00) but 3557 held; dip to 3559 at 09:45 was bought. Resting. No trades today.
 - **14:30:** 3556. Failed again at 3574 (11:25), broke 3557 at about 12:15, low 3548.4 (12:55). Bounce stopped at 3563 (13:35). Sellers are taking back control: 3580, 3574, 3563. For the record only, not a trade: a break sell near 3554, SL 3575, 2R at about 3512. 1H trend rule not checked. US claims at 15:30.
 - **16:50:** 3578. My 14:30 read (sellers in control) was wrong. Second low held at 3550.6 (15:20), claims were in line (188K), price broke 3563 at about 15:40 and ran to 3591.4 (16:20). Now pulling back. The break sell noted at 14:30 (3554, SL 3575) would have lost 1R. Not counted: rest day.
+- **18:15, day close:** 3571. Second push reached 3594.1 (17:05) and failed, back to 3565.2 (18:00). Day: 3509 low, 3594 high.
+- **Levels for Mon 4 Jan:** G2 buy on a sweep of 3548.4 (grade A), G3 sell on a failed retest under 3594 (grade C). No plan for 3509 or 3594 as sweeps: both look like major swings, which setup 1 skips. 3599 and 3624 will be older than 5 days by Monday.
+- **To check:** ZoneSweep trades on 30 and 31 Dec, from the MT5 History report.

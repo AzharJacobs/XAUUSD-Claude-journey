@@ -90,7 +90,7 @@ for op, col in (("greaterThan", "91D68B"), ("lessThan", "F4ABAB")): b.conditiona
 LOG = json.load(open("journal/forward_log.json"))
 DD = lambda s: DT.strptime(s + (" 2026" if s.split()[1] in ("Nov", "Dec") else " 2027"), "%d %b %Y")
 g = sheet("Plans", ["Plan", "Date", "Time (SAST)", "Setup", "Direction", "Zone", "Why this zone", "Entry", "SL", "TP", "Risk (pts)", "Status", "Result (R)", "What happened", "Written before the break", "Grade (before entry)", "Why this grade"], (7, 11.2, 8, 20, 9, 18, 46, 9.5, 9.5, 9.5, 8, 11, 9, 48, 11, 9, 40),
-    [[q["id"], DT.fromisoformat(q["date"]), q["time"], q["setup"], q["dir"], q["zone"], q["why"], q["entry"], q["sl"], q["tp"], f"=ABS(H{i}-I{i})", q["status"], q["r"], q["what"], q["ahead"], q["grade"], q["grade_why"]] for i, q in enumerate(LOG["plans"], 2)], {2: "ddd d mmm", 8: "#,##0.0", 9: "#,##0.0", 10: "#,##0.0", 11: "0.0", 13: "+0.0;-0.0;0.0"})
+    [[q["id"], DT.fromisoformat(q["date"]), q["time"], q["setup"], q["dir"], q["zone"], q["why"], q["entry"], q["sl"], q["tp"], f'=IF(OR(H{i}="",I{i}=""),"",ABS(H{i}-I{i}))', q["status"], q["r"], q["what"], q["ahead"], q["grade"], q["grade_why"]] for i, q in enumerate(LOG["plans"], 2)], {2: "ddd d mmm", 8: "#,##0.0", 9: "#,##0.0", 10: "#,##0.0", 11: "0.0", 13: "+0.0;-0.0;0.0"})
 g.freeze_panes = "C2"
 v = DataValidation(type="list", formula1='"Planned,Not triggered,Open,Won,Lost,Breakeven"', allow_blank=True); v.add("L2:L400"); g.add_data_validation(v)
 for rg, mp in (("L2:L400", {"Won": "91D68B", "Lost": "F4ABAB", "Breakeven": "FAB219", "Open": "9EC5F4"}), ("E2:E400", {"Buy": "91D68B", "Sell": "F4ABAB"})):

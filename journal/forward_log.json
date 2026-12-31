@@ -1,6 +1,12 @@
 {
  "lessons": [
   [
+   "31 Dec",
+   "Do not call who is in control before a side breaks. Name the price that decides it.",
+   "31 Dec 14:30: I said sellers, 3548 never broke, price ran to 3591",
+   "New. One case"
+  ],
+  [
    "30 Dec",
    "The 1H trend rule fits the break setup, not the sweep and snap back.",
    "ZoneSweep MAIN: most profit came against the 1H trend",
@@ -159,6 +165,15 @@
    "None. About 3 in 10 turns go straight"
   ],
   [
+   "30 Dec",
+   "17:05",
+   "3559 to 3514 (-$45)",
+   "Straight down from 3559, no retest",
+   "No plan",
+   "No check-ins yet",
+   "None. No second chance on this one"
+  ],
+  [
    "31 Dec",
    "03:10",
    "3509 to 3580 (+$71)",
@@ -184,6 +199,15 @@
    "No new trades (thin market)",
    "Rest day. I read sellers in control at 14:30, which was wrong",
    "Not one of the two setups (3548 was no 12-hour low). Note how often this happens"
+  ],
+  [
+   "31 Dec",
+   "17:05",
+   "3594 to 3565 (-$29)",
+   "Second push over 3591 failed at 3594 (17:05)",
+   "No new trades (thin market)",
+   "Rest day by the rules",
+   "Turn setup may still build: see plan G3"
   ]
  ],
  "reviews": [
@@ -235,6 +259,13 @@
    "Sweep trades entered 03:00-04:00: 6 for -0.4R (Sep-Dec), 11 for +3.5R (Jan-Sep)",
    "Only 17 trades, and the two periods disagree",
    "No rule. Keep noting it"
+  ],
+  [
+   "31 Dec",
+   "Week 28 to 31 Dec",
+   "ZoneSweep: 3 known trades, 0R, -$6.59 (30 and 31 Dec not checked yet). My plans: 0 trades",
+   "Rules changed three times in a week, all before a first trade. One wrong read (14:30 on 31 Dec)",
+   "No more rule changes for 20 trades. Levels for the next session get graded at 18:15"
   ]
  ],
  "plans": [
@@ -255,6 +286,42 @@
    "ahead": "Yes",
    "grade": null,
    "grade_why": "Withdrawn before grades started"
+  },
+  {
+   "date": "2027-01-04",
+   "time": "Written 31 Dec 18:16",
+   "status": "Planned",
+   "r": null,
+   "ahead": "Yes",
+   "id": "G2",
+   "setup": "Setup 1: sweep and snap back",
+   "dir": "Buy",
+   "zone": "3,548.4 (31 Dec 12:55 low)",
+   "why": "First higher low after the 3509 sweep. Price ran $46 up from it. Buyers have made higher lows since 03:00 on 31 Dec, but the bigger move since 24 Dec is still down.",
+   "entry": 3548.5,
+   "sl": null,
+   "tp": null,
+   "what": "Only if price goes to 3545.4 or lower and a 5M candle closes back over 3548.4. SL $1 under the furthest point, target $15 or 1.5R. Valid from Mon 4 Jan until about 12:00 on 5 Jan.",
+   "grade": "A",
+   "grade_why": "A dip under the first higher low that closes back means the stops were taken while buyers still hold the turn."
+  },
+  {
+   "date": "2027-01-04",
+   "time": "Written 31 Dec 18:16",
+   "status": "Planned",
+   "r": null,
+   "ahead": "Yes",
+   "id": "G3",
+   "setup": "Setup 2: break after a failed retest",
+   "dir": "Sell",
+   "zone": "3,594.1 high, first bounce 3,565.2",
+   "why": "New 12-hour high at 17:05, then a fall to 3565.2 at 18:00. Still needs a retest to about 3580 or higher that stays under 3594.",
+   "entry": 3565.1,
+   "sl": null,
+   "tp": null,
+   "what": "Only after that retest, then a 5M close under 3565.2 (or the lowest price before the retest), and only if the last 1H close is under the 1H 50 EMA. SL $1 over the retest, target 2R. Valid from Mon 4 Jan, dead over 3594.1.",
+   "grade": "C",
+   "grade_why": "Sells into higher lows (3509, 3548). My sell read at 14:30 on 31 Dec was wrong for the same reason."
   }
  ]
 }
